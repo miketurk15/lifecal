@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Email Verified — Life.Cal Newsletter</title>
+  <meta name="description" content="Your Life.Cal email has been verified.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/normalize.css" rel="stylesheet" type="text/css">
+  <link href="css/site.css" rel="stylesheet" type="text/css">
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="site-shell">
+      <nav class="site-nav" data-site-nav>
+        <a href="index.html" class="brand" aria-label="Life.Cal home">
+          <img src="images/brand-mark.png" alt="" class="brand-mark">
+          <span class="brand-text">Life.Cal Newsletter</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="site-shell">
+      <section class="content-card" style="max-width:540px;margin:60px auto;text-align:center;padding:48px 40px;">
+
+        <div id="state-done" hidden>
+          <p style="font-size:3rem;margin:0 0 16px;">✅</p>
+          <h1 class="section-title">You're verified.</h1>
+          <p class="section-copy">Your first personalized life calendar is on its way to your inbox right now. From here on, expect one email every Monday.</p>
+          <a href="index.html" class="button" style="margin-top:24px;display:inline-block;">Back to Life.Cal</a>
+        </div>
+
+        <div id="state-already" hidden>
+          <p style="font-size:3rem;margin:0 0 16px;">👍</p>
+          <h1 class="section-title">Already verified.</h1>
+          <p class="section-copy">This email was confirmed earlier. You're on the list and your next calendar will arrive on Monday.</p>
+          <a href="index.html" class="button" style="margin-top:24px;display:inline-block;">Back to Life.Cal</a>
+        </div>
+
+        <div id="state-invalid" hidden>
+          <p style="font-size:3rem;margin:0 0 16px;">🤔</p>
+          <h1 class="section-title">Link looks off.</h1>
+          <p class="section-copy">This verification link is missing or invalid. It may have expired or been used. Try signing up again, or contact us if you need help.</p>
+          <a href="index.html#subscribe" class="button" style="margin-top:24px;display:inline-block;">Sign up again</a>
+        </div>
+
+        <div id="state-error" hidden>
+          <p style="font-size:3rem;margin:0 0 16px;">⚠️</p>
+          <h1 class="section-title">Something went wrong.</h1>
+          <p class="section-copy">We couldn't verify your email right now. Please try the link again in a minute, or reach out if the issue continues.</p>
+          <a href="mailto:lifecal.newsletter@gmail.com" class="button" style="margin-top:24px;display:inline-block;">Contact us</a>
+        </div>
+
+        <div id="state-loading">
+          <p class="section-copy" style="color:var(--muted);">One moment…</p>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-shell site-footer-inner">
+      <div class="site-footer-brand">
+        <div class="site-footer-title">Life.Cal Newsletter</div>
+        <p class="site-footer-copy">A weekly reminder that your time is finite, and worth using well.</p>
+      </div>
+      <div class="site-footer-actions">
+        <div class="site-footer-links">
+          <a href="index.html#contact" class="site-footer-link">Contact</a>
+          <a href="privacy.html" class="site-footer-link">Privacy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var status = params.get("status") || "invalid";
+      var stateMap = {
+        done: "state-done",
+        already: "state-already",
+        invalid: "state-invalid",
+        error: "state-error"
+      };
+      var stateId = stateMap[status] || "state-invalid";
+
+      document.getElementById("state-loading").hidden = true;
+      document.getElementById(stateId).hidden = false;
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Calendar Preview — Life.Cal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&family=Merriweather:wght@300;400;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/normalize.css" rel="stylesheet" type="text/css">
+  <link href="css/site.css" rel="stylesheet" type="text/css">
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
+  <style>
+    .preview-shell {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 16px 80px;
+    }
+    .preview-header {
+      padding: 48px 0 32px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="site-shell">
+      <nav class="site-nav" data-site-nav>
+        <a href="index.html" class="brand" aria-label="Life.Cal home">
+          <img src="images/brand-mark.png" alt="" class="brand-mark">
+          <span class="brand-text">Life.Cal Newsletter</span>
+        </a>
+        <div class="nav-menu">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="index.html#subscribe" class="nav-link">Subscribe</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="preview-shell">
+      <div class="preview-header">
+        <span class="eyebrow">Internal tool</span>
+        <h1 class="hero-title" style="font-size:2rem;margin-top:8px;">Calendar Preview</h1>
+        <p class="section-copy" style="max-width:480px;margin:12px auto 0;">Enter a birth date to render the personalized life calendar and see the exact email subscribers will receive.</p>
+      </div>
+
+      <div id="calendar-preview-mount"></div>
+    </div>
+  </main>
+
+  <script src="js/calendar-widget.js" type="text/javascript"></script>
+  <script>
+    LifeCalWidget.mount({
+      root: document.getElementById("calendar-preview-mount"),
+      showNameField: true,
+      defaultName: "Alex"
+    });
+  </script>
+</body>
+</html>

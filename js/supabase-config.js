@@ -1,0 +1,4 @@
+window.LIFE_CAL_SUPABASE_CONFIG = {
+  supabaseUrl: "https://odoluokxxyzcgrztsmcb.supabase.co",
+  supabaseAnonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9kb2x1b2t4eHl6Y2dyenRzbWNiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY0Nzg2OTYsImV4cCI6MjA5MjA1NDY5Nn0.3LKjNT-7wdYyRqib7U9TJo9AIDqp0IUuwRcUWp9exUg"
+};

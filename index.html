@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Life.Cal Newsletter</title>
+  <meta name="description" content="A weekly email that shows the weeks you have lived and the weeks still ahead.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&family=Merriweather:wght@300;400;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/normalize.css" rel="stylesheet" type="text/css">
+  <link href="css/site.css" rel="stylesheet" type="text/css">
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
+  <link href="images/webclip.png" rel="apple-touch-icon">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="site-shell">
+      <nav class="site-nav" data-site-nav>
+        <a href="#top" class="brand" aria-label="Life.Cal home">
+          <img src="images/brand-mark.png" alt="" class="brand-mark">
+          <span class="brand-text">Life.Cal Newsletter</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <div class="nav-menu">
+          <a href="#preview" class="nav-link">Preview</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#subscribe" class="nav-link">Subscribe</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="site-shell">
+      <section class="hero">
+        <div>
+          <span class="eyebrow">A weekly reminder that time is finite</span>
+          <h1 class="hero-title">See your life in weeks, not abstractions.</h1>
+          <p class="hero-subtitle">Life.Cal sends a weekly email every Monday with a personalized life calendar built around your birth date.</p>
+          <p class="hero-copy">Instead of time feeling infinite, you get a visual grid of the weeks you have already lived and the weeks still ahead. The goal is simple: make your time feel tangible enough to value it more.</p>
+          <div class="button-row">
+            <a href="#subscribe" class="button">Join the newsletter</a>
+            <a href="#about" class="button-secondary">Read the mission</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="images/hero-life-calendar.png" srcset="images/hero-life-calendar-500.png 500w, images/hero-life-calendar-800.png 800w, images/hero-life-calendar.png 880w" sizes="(max-width: 900px) 100vw, 42vw" alt="Life.Cal weekly calendar preview" class="hero-image">
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="preview" class="showcase-panel">
+        <div class="showcase-panel-header">
+          <span class="eyebrow">Try it yourself</span>
+          <h2 class="section-title">Enter your birth date and see exactly what you'll receive each week.</h2>
+        </div>
+        <div id="calendar-preview-mount"></div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="about" class="showcase-panel">
+        <div class="showcase-panel-header">
+          <span class="eyebrow">About the project</span>
+          <h2 class="section-title">The mission is to bring back the value of a single day.</h2>
+        </div>
+        <section class="about-grid">
+          <article class="content-card">
+            <h3 class="section-title">What we believe</h3>
+            <p class="section-copy">In the digital age, everyone is competing for your attention and your time. Dopamine drives our subconscious mind to follow what feels good, which is exactly what companies rely on for profit.</p>
+            <p class="section-copy">We wanted to create a newsletter that not only inspires, but also grounds our individual readers.</p>
+            <p class="section-copy">To create a subtle pause with the least amount of friction.</p>
+            <p class="section-copy">Being reminded of death is morbid, but it is our reality. We can either choose to be afraid of it, or embrace it to work in our benefit.</p>
+            <p class="section-copy">The choice is yours.</p>
+          </article>
+          <div class="hero-card">
+            <img src="images/about-mission-photo.png" srcset="images/about-mission-photo-500.png 500w, images/about-mission-photo-800.png 800w, images/about-mission-photo.png 952w" sizes="(max-width: 900px) 100vw, 40vw" alt="Life.Cal mission imagery" class="content-image" loading="lazy">
+          </div>
+        </section>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="quote-card">
+        <h2 class="section-title">A poem to ponder</h2>
+        <blockquote>
+          “For that dash represents all the time that they spent alive on earth. What matters is how we live and love and how we spend our dash.”
+        </blockquote>
+        <cite>
+          From “The Dash” by Linda Ellis.
+          <a href="https://100.best-poems.net/dash.html" target="_blank" rel="noreferrer">Read the full poem</a>.
+        </cite>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="subscribe" class="showcase-panel">
+        <div class="showcase-panel-header">
+          <span class="eyebrow">Join the list</span>
+          <h2 class="section-title">Start receiving your weekly life calendar.</h2>
+        </div>
+        <section class="subscription-layout">
+          <div class="preview-stack">
+            <article class="showcase-image-card hero-card">
+              <div class="showcase-panel-header">
+                <span class="eyebrow">What happens next</span>
+                <h3 class="section-title">Start valuing your time more, one week at a time.</h3>
+              </div>
+              <img src="images/newsletter-preview.png" srcset="images/newsletter-preview-500.png 500w, images/newsletter-preview.png 610w" sizes="(max-width: 900px) 100vw, 46vw" alt="Newsletter signup preview" class="content-image" loading="lazy">
+            </article>
+          </div>
+
+          <div class="signup-card signup-card-tall">
+            <form id="newsletter-signup-form" class="signup-form" novalidate>
+              <div class="signup-grid">
+                <div>
+                  <label for="first-name" class="signup-label">First name</label>
+                  <input id="first-name" name="first_name" type="text" maxlength="80" class="signup-input" autocomplete="given-name" required>
+                </div>
+                <div>
+                  <label for="last-name" class="signup-label">Last name</label>
+                  <input id="last-name" name="last_name" type="text" maxlength="80" class="signup-input" autocomplete="family-name" required>
+                </div>
+              </div>
+              <div>
+                <label for="email" class="signup-label">Email address</label>
+                <input id="email" name="email" type="email" maxlength="255" class="signup-input" autocomplete="email" required>
+              </div>
+              <div>
+                <label for="birth-date" class="signup-label">Birth date</label>
+                <input id="birth-date" name="birth_date" type="date" class="signup-input" required>
+              </div>
+              <button type="submit" id="signup-submit" class="signup-submit">Join the newsletter</button>
+              <p class="signup-delivery-note">Verify your email to receive your first calendar.</p>
+              <p class="signup-trust-note">After you confirm, you’ll receive one weekly email every Monday. Every email includes an unsubscribe link.</p>
+              <p id="signup-feedback" class="signup-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="content-card faq-card">
+        <span class="eyebrow">Quick answers</span>
+        <h2 class="section-title">What people usually want to know before signing up.</h2>
+        <div class="faq-grid">
+          <article class="faq-item">
+            <h3 class="faq-question">What will I receive?</h3>
+            <p class="section-copy">A weekly email with a personalized life calendar that shows the weeks you have already lived and the weeks still ahead.</p>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-question">How often will you email me?</h3>
+            <p class="section-copy">Once a week, every Monday. This is meant to be a simple recurring reminder, not a high-volume newsletter.</p>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-question">Can I unsubscribe anytime?</h3>
+            <p class="section-copy">Yes. Every email will include an unsubscribe link so you can remove yourself from the list at any time.</p>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-question">Will this stay free?</h3>
+            <p class="section-copy">Yes. I want this newsletter to stay free. I’m open to sponsors that do not take away from the idea behind it, because I can’t fund everything myself, but the project should stay true to its purpose.</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section id="contact" class="contact-card content-card">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-copy">Questions, comments, or ideas can be sent directly to the project inbox.</p>
+        <a href="mailto:lifecal.newsletter@gmail.com" class="contact-link">lifecal.newsletter@gmail.com</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-shell site-footer-inner">
+      <div class="site-footer-brand">
+        <div class="site-footer-title">Life.Cal Newsletter</div>
+        <p class="site-footer-copy">A weekly reminder that your time is finite, and worth using well.</p>
+      </div>
+      <div class="site-footer-actions">
+        <div class="site-footer-links">
+          <a href="#contact" class="site-footer-link">Contact</a>
+          <a href="privacy.html" class="site-footer-link">Privacy</a>
+          <a href="#subscribe" class="site-footer-link">Unsubscribe anytime</a>
+        </div>
+        <div class="site-footer-cta">
+          <a href="#subscribe" class="button">Join the newsletter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/signup-form.js" type="text/javascript"></script>
+  <script src="js/site.js" type="text/javascript"></script>
+  <script src="js/calendar-widget.js" type="text/javascript"></script>
+  <script>
+    LifeCalWidget.mount({
+      root: document.getElementById("calendar-preview-mount"),
+      showNameField: true,
+      showStats: false,
+      showCanvas: false,
+      defaultName: "Friend"
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Admin | Life.Cal Newsletter</title>
+  <meta name="description" content="Life.Cal Newsletter admin dashboard.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&family=Merriweather:wght@300;400;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/normalize.css" rel="stylesheet" type="text/css">
+  <link href="css/site.css" rel="stylesheet" type="text/css">
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
+  <link href="images/webclip.png" rel="apple-touch-icon">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-shell">
+      <nav class="site-nav" data-site-nav>
+        <a href="index.html" class="brand" aria-label="Life.Cal home">
+          <img src="images/brand-mark.png" alt="" class="brand-mark">
+          <span class="brand-text">Life.Cal Newsletter</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <div class="nav-menu">
+          <a href="subscription.html" class="nav-link">Subscribe</a>
+          <a href="about.html" class="nav-link">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="site-shell admin-shell">
+      <section class="admin-header">
+        <div>
+          <span class="eyebrow">Admin</span>
+          <h1 class="admin-title">Subscriber dashboard</h1>
+          <p class="admin-subtitle">Sign in with your Supabase admin account to review subscribers, search records, and export the current list.</p>
+        </div>
+        <button id="admin-signout" class="admin-secondary-button hidden" type="button">Sign out</button>
+      </section>
+
+      <section id="admin-auth-card" class="signup-card">
+        <form id="admin-login-form" class="signup-form" novalidate>
+          <div>
+            <label for="admin-email" class="signup-label">Admin email</label>
+            <input id="admin-email" name="email" type="email" maxlength="255" class="signup-input" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="admin-password" class="signup-label">Password</label>
+            <input id="admin-password" name="password" type="password" maxlength="255" class="signup-input" autocomplete="current-password" required>
+          </div>
+          <button type="submit" class="signup-submit">Sign in</button>
+          <p id="admin-auth-feedback" class="signup-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section id="admin-dashboard" class="admin-dashboard hidden">
+        <div class="admin-actions">
+          <div class="admin-stat-card">
+            <div class="admin-stat-label">Total subscribers</div>
+            <div id="subscriber-count" class="admin-stat-value">0</div>
+          </div>
+          <div class="content-card">
+            <div class="admin-controls">
+              <input id="subscriber-search" type="search" class="signup-input" placeholder="Search by name, email, timezone, or key">
+              <button id="refresh-subscribers" class="admin-secondary-button" type="button">Refresh</button>
+              <button id="export-subscribers" class="admin-secondary-button" type="button">Export CSV</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-table-wrapper">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Unique key</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Birth date</th>
+                <th>Timezone</th>
+                <th>Signed up</th>
+              </tr>
+            </thead>
+            <tbody id="subscriber-table-body">
+              <tr>
+                <td colspan="6" class="admin-empty-state">No subscribers loaded yet.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p id="admin-data-feedback" class="signup-feedback" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/admin-dashboard.js" type="text/javascript"></script>
+  <script src="js/site.js" type="text/javascript"></script>
+</body>
+</html>

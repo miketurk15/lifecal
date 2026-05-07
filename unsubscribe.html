@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Unsubscribe — Life.Cal Newsletter</title>
+  <meta name="description" content="Unsubscribe from the Life.Cal Newsletter.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/normalize.css" rel="stylesheet" type="text/css">
+  <link href="css/site.css" rel="stylesheet" type="text/css">
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="site-shell">
+      <nav class="site-nav" data-site-nav>
+        <a href="index.html" class="brand" aria-label="Life.Cal home">
+          <img src="images/brand-mark.png" alt="" class="brand-mark">
+          <span class="brand-text">Life.Cal Newsletter</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="site-shell">
+      <section class="content-card" style="max-width:540px;margin:60px auto;text-align:center;padding:48px 40px;">
+
+        <!-- done -->
+        <div id="state-done" hidden>
+          <p style="font-size:3rem;margin:0 0 16px;">👋</p>
+          <h1 class="section-title">You've been unsubscribed.</h1>
+          <p class="section-copy">You won't receive any more emails from Life.Cal. If you change your mind, you can always sign up again.</p>
+          <a href="index.html#subscribe" class="button" style="margin-top:24px;display:inline-block;">Resubscribe</a>
+        </div>
+
+        <!-- already unsubscribed / missing id -->
+        <div id="state-missing" hidden>
+          <p style="font-size:3rem;margin:0 0 16px;">🤔</p>
+          <h1 class="section-title">Link looks off.</h1>
+          <p class="section-copy">This unsubscribe link is missing or invalid. If you're trying to unsubscribe, reach out directly and we'll take care of it.</p>
+          <a href="mailto:lifecal.newsletter@gmail.com" class="button" style="margin-top:24px;display:inline-block;">Contact us</a>
+        </div>
+
+        <!-- error -->
+        <div id="state-error" hidden>
+          <p style="font-size:3rem;margin:0 0 16px;">⚠️</p>
+          <h1 class="section-title">Something went wrong.</h1>
+          <p class="section-copy">We couldn't process your request right now. Please try again or contact us and we'll unsubscribe you manually.</p>
+          <a href="mailto:lifecal.newsletter@gmail.com" class="button" style="margin-top:24px;display:inline-block;">Contact us</a>
+        </div>
+
+        <!-- fallback while JS parses the URL -->
+        <div id="state-loading">
+          <p class="section-copy" style="color:var(--muted);">One moment…</p>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-shell site-footer-inner">
+      <div class="site-footer-brand">
+        <div class="site-footer-title">Life.Cal Newsletter</div>
+        <p class="site-footer-copy">A weekly reminder that your time is finite, and worth using well.</p>
+      </div>
+      <div class="site-footer-actions">
+        <div class="site-footer-links">
+          <a href="index.html#contact" class="site-footer-link">Contact</a>
+          <a href="privacy.html" class="site-footer-link">Privacy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var status = params.get("status") || "missing";
+      var stateMap = { done: "state-done", missing: "state-missing", error: "state-error" };
+      var stateId = stateMap[status] || "state-missing";
+
+      document.getElementById("state-loading").hidden = true;
+      document.getElementById(stateId).hidden = false;
+    })();
+  </script>
+</body>
+</html>
