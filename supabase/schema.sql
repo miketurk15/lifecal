@@ -52,12 +52,10 @@ execute procedure public.set_updated_at();
 
 alter table public.subscribers enable row level security;
 
+-- Anon inserts are DISABLED. All signups must go through the signup Edge
+-- Function, which validates a Cloudflare Turnstile token and inserts via
+-- the service_role (bypassing RLS).
 drop policy if exists "Public can insert subscribers" on public.subscribers;
-create policy "Public can insert subscribers"
-on public.subscribers
-for insert
-to anon
-with check (true);
 
 drop policy if exists "Authenticated users can read subscribers" on public.subscribers;
 create policy "Authenticated users can read subscribers"
